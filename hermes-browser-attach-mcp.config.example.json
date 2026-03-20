@@ -1,0 +1,32 @@
+{
+  "server": {
+    "name": "hermes-browser-attach-mcp",
+    "version": "0.1.0"
+  },
+  "logging": {
+    "level": "info"
+  },
+  "chromeMcp": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "chrome-devtools-mcp@latest",
+      "--autoConnect",
+      "--experimentalStructuredContent",
+      "--experimental-page-id-routing"
+    ],
+    "connectionTimeoutMs": 15000
+  },
+  "defaultProfile": "user",
+  "profiles": {
+    "user": {
+      "browserKind": "chrome",
+      "attachOnly": true
+    },
+    "brave": {
+      "browserKind": "brave",
+      "attachOnly": true,
+      "userDataDir": "~/.config/BraveSoftware/Brave-Browser"
+    }
+  }
+}

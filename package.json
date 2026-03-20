@@ -1,0 +1,42 @@
+{
+  "name": "hermes-browser-attach-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone MCP adapter that gives Hermes live attach to local Chrome/Brave sessions via chrome-devtools-mcp",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "hermes-browser-attach-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts"
+  },
+  "keywords": [
+    "mcp",
+    "hermes",
+    "chrome",
+    "brave",
+    "browser-automation",
+    "chrome-devtools-mcp"
+  ],
+  "author": "Open source contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "yaml": "^2.8.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}

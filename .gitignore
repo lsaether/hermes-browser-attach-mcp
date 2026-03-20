@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+invalid-config.json
+hermes-browser-attach-mcp.config.local.json
